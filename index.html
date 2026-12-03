@@ -18,6 +18,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet"
 href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
@@ -60,25 +62,31 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
             <div class="hero-content">
 
-                <p>Hello, I'm</p>
+<div class="hero-intro">
+    <p>Hello, I'm</p>
+    <h1>
+        <span id="typing-name"></span><span class="typing-cursor">|</span>
+    </h1>
+    <h2 class="animated-role">
+        Python & Web Developer
+    </h2>
+</div>
 
-                <h1>Sayan Kundu</h1>
-
-                <h2>Python & Web Developer</h2>
-
-                <p>
+                <p  data-aos="fade-right" data-aos-duration="1000">
                     I build modern, responsive and user-friendly
                     web applications using modern technologies.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn">View Projects</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    <a data-aos="fade-up"
+     data-aos-anchor-placement="top" data-aos-duration="1000" href="#projects" class="btn">View Projects</a>
+                    <a data-aos="fade-up"
+     data-aos-anchor-placement="top" data-aos-duration="1500"href="#contact" class="btn btn-outline">Contact Me</a>
                 </div>
 
             </div>
 
-            <div class="hero-image">
+            <div data-aos="fade-left" data-aos-duration="1000" class="hero-image">
                 <img src="assets/sayan_kundu.png" alt="Sayan Kundu - Developer">
             </div>
 
@@ -90,15 +98,18 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 <section id="about" class="about">
 
     <div class="section-heading">
-        <p class="subtitle">GET TO KNOW ME</p>
-        <h2>About Me</h2>
+        <p data-aos="fade-down"
+     data-aos-anchor-placement="bottom-bottom" data-aos-duration="1200"class="subtitle">GET TO KNOW ME</p>
+        <h2 data-aos="fade-up"
+     data-aos-anchor-placement="bottom-bottom" data-aos-duration="1200">About Me</h2>
     </div>
 
     <div class="about-container">
 
         <div class="about-content">
 
-            <h3>I'm Sayan Kundu, a Developer.</h3>
+            <h3 data-aos="fade-right"
+     data-aos-anchor-placement="bottom-bottom" data-aos-duration="1200">I'm Sayan Kundu, a Developer.</h3>
 
             <p>
                 I am a passionate developer with an academic
@@ -120,7 +131,8 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
                 working with HTML, CSS, JavaScript and Figma.
             </p>
 
-            <a href="assets/Sayan Kundu Cv_2026 Dec.pdf"
+            <a data-aos="fade-up"
+     data-aos-anchor-placement="bottom-bottom" data-aos-duration="1200" href="assets/Sayan Kundu Cv_2026 Dec.pdf"
                class="btn"
                download>
                 Download Resume
@@ -130,25 +142,29 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
         <div class="about-details">
 
-            <div class="detail-card">
+            <div data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-duration="700" class="detail-card">
                 <h4>Education</h4>
                 <p><span id="btech">B.Tech</span> - Electronics & Communication Engineering</p>
                 <span>2022 - 2025</span>
             </div>
 
-            <div class="detail-card">
+            <div data-aos="fade-up"
+     data-aos-anchor-placement="bottom-bottom" data-aos-duration="1000"class="detail-card">
                 <h4>Diploma</h4>
                 <p>Electronics & Communication Engineering</p>
                 <span>2019 - 2022</span>
             </div>
 
-            <div class="detail-card">
+            <div data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-duration="700" class="detail-card" class="detail-card">
                 <h4>Experience</h4>
                 <p>Industrial Trainer</p>
                 <span>January 2026 - Present</span>
             </div>
 
-            <div class="detail-card">
+            <div data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-duration="1000" class="detail-card" class="detail-card">
                 <h4>Location</h4>
                 <p>Kolkata, West Bengal</p>
             </div>
@@ -177,16 +193,16 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <div class="skills-container">
 
         <!-- Programming -->
-        <div class="skill-card">
+        <div  class="skill-card" data-aos="fade-right" data-aos-duration="1000">
             <h3>Programming Languages</h3>
 
             <div class="skill-items">
-                <div class="skill-item">
+                <div  class="skill-item" >
                     <i class="devicon-python-plain colored"></i>
                     <span>Python</span>
                 </div>
 
-                <div class="skill-item">
+                <div class="skill-item" >
                     <i class="devicon-javascript-plain colored"></i>
                     <span>JavaScript</span>
                 </div>
@@ -194,7 +210,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         </div>
 
         <!-- Frontend -->
-        <div class="skill-card">
+        <div class="skill-card" data-aos="fade-left" data-aos-duration="1000">
             <h3>Frontend Development</h3>
 
             <div class="skill-items">
@@ -216,7 +232,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         </div>
 
         <!-- Backend -->
-        <div class="skill-card">
+        <div class="skill-card" data-aos="fade-right" data-aos-duration="1000">
             <h3>Backend Development</h3>
 
             <div class="skill-items">
@@ -238,7 +254,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         </div>
 
         <!-- Database -->
-        <div class="skill-card">
+        <div class="skill-card" data-aos="fade-left" data-aos-duration="1000">
             <h3>Databases</h3>
 
             <div class="skill-items">
@@ -255,7 +271,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         </div>
 
         <!-- Tools -->
-        <div class="skill-card">
+        <div  class="skill-card" data-aos="fade-up" data-aos-duration="1200">
             <h3>Tools & Platforms</h3>
 
             <div class="skill-items">
@@ -316,7 +332,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
                 <span>01</span>
             </div>
 
-            <div class="project-content">
+            <div class="project-content" >
 
                 <span class="project-category">IoT Project</span>
 
@@ -476,7 +492,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         <div class="timeline-item">
             <div class="timeline-dot"></div>
 
-            <div class="timeline-content">
+            <div class="timeline-content" data-aos="zoom-in-up" data-aos-duration="1000">
                 <span class="timeline-category">PROFESSIONAL EXPERIENCE</span>
                 <span class="timeline-date">January 2026 – Present</span>
 
@@ -500,7 +516,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         </div>
 
         <!-- B.Tech -->
-        <div class="timeline-item">
+        <div class="timeline-item" class="timeline-content" data-aos="zoom-in-up" data-aos-duration="1000">
             <div class="timeline-dot"></div>
 
             <div class="timeline-content">
@@ -515,7 +531,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         </div>
 
         <!-- Diploma -->
-        <div class="timeline-item">
+        <div class="timeline-item" class="timeline-content" data-aos="zoom-in-up" data-aos-duration="1000">
             <div class="timeline-dot"></div>
 
             <div class="timeline-content">
@@ -530,7 +546,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         </div>
 
         <!-- Secondary -->
-        <div class="timeline-item">
+        <div class="timeline-item" class="timeline-content" data-aos="zoom-in-up" data-aos-duration="1000">
             <div class="timeline-dot"></div>
 
             <div class="timeline-content">
@@ -539,8 +555,6 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
                 <h3>Secondary Examination</h3>
                 <h4>Sodepur High School</h4>
-
-                <p>Percentage: <strong>59%</strong></p>
             </div>
         </div>
 
@@ -559,7 +573,7 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
     <div class="contact-container">
 
-        <div class="contact-info">
+        <div class="contact-info" class="timeline-content" data-aos="zoom-in-up" data-aos-duration="1200">
             <h3>Let's Talk</h3>
             <p>
                 I'm open to developer opportunities, collaborations,
@@ -609,27 +623,62 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
             </div>
         </div>
 
-        <div class="contact-form">
+        <div class="contact-form" class="timeline-content" data-aos="zoom-in-up" data-aos-duration="1200">
             <h3>Send a Message</h3>
 
-            <form id="contactForm">
-                <input type="text" name="name"
-                    placeholder="Your Name" required>
+            
+<form 
+    id="contactForm"
+    name="portfolio-contact"
+    method="POST"
+    data-netlify="true"
+    data-netlify-honeypot="bot-field"
+>
+    <!-- Netlify form identification -->
+    <input type="hidden" name="form-name" value="portfolio-contact">
 
-                <input type="email" name="email"
-                    placeholder="Your Email" required>
+    <!-- Spam protection -->
+    <p hidden>
+        <label>
+            Don't fill this out:
+            <input name="bot-field">
+        </label>
+    </p>
 
-                <input type="text" name="subject"
-                    placeholder="Subject" required>
+    <input 
+        type="text" 
+        name="name"
+        placeholder="Your Name" 
+        required
+    >
 
-                <textarea name="message" rows="6"
-                    placeholder="Your Message" required></textarea>
+    <input 
+        type="email" 
+        name="email"
+        placeholder="Your Email" 
+        required
+    >
 
-                <button type="submit" class="btn">
-                    Send Message
-                    <i class="fas fa-paper-plane"></i>
-                </button>
-            </form>
+    <input 
+        type="text" 
+        name="subject"
+        placeholder="Subject" 
+        required
+    >
+
+    <textarea 
+        name="message" 
+        rows="6"
+        placeholder="Your Message" 
+        required
+    ></textarea>
+
+    <button type="submit" class="btn">
+        Send Message
+        <i class="fas fa-paper-plane"></i>
+    </button>
+</form>
+
         </div>
 
     </div>
@@ -642,6 +691,10 @@ href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         <p>© 2026 Sayan Kundu. All Rights Reserved.</p>
     </footer>
 
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
 
     <!-- JavaScript -->
     <script src="script.js"></script>

@@ -1276,6 +1276,8 @@ body.dark-theme .skill-card {
     border-color: #334155;
 }
 
+
+
 body.dark-theme .skill-card h3,
 body.dark-theme .skill-card h4 {
     color: #f1f5f9;
@@ -1361,7 +1363,10 @@ body.dark-theme .timeline-tags span {
     background-color: #263b59;
     color: #93c5fd;
 }
-
+.timeline-item{
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    transform: translateY(0);
+}
 /* =========================================
    CONTACT SECTION
 ========================================= */
@@ -1529,6 +1534,70 @@ body.dark-theme footer {
 @media (prefers-reduced-motion: reduce) {
     .timeline-dot,
     .timeline-dot::after {
+        animation: none;
+    }
+}
+
+/* HERO TYPEWRITER ANIMATION */
+
+.hero-intro h1 {
+    min-height: 1.3em;
+    letter-spacing: 1px;
+}
+
+.typing-cursor {
+    color: #2563eb;
+    font-weight: 400;
+    animation: blinkCursor 0.8s infinite;
+}
+
+@keyframes blinkCursor {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+/* DEVELOPER ROLE ANIMATION */
+
+.animated-role {
+    display: inline-block;
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #38bdf8,
+        #2563eb
+    );
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: roleGradient 4s linear infinite,
+               roleReveal 1s ease both;
+}
+
+@keyframes roleGradient {
+    to {
+        background-position: 200% center;
+    }
+}
+
+@keyframes roleReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .typing-cursor,
+    .animated-role {
         animation: none;
     }
 }

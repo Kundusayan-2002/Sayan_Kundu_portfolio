@@ -122,3 +122,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const typingElement = document.getElementById("typing-name");
+
+    if (!typingElement) return;
+
+    const text = "Sayan Kundu";
+    let index = 0;
+
+    function typeName() {
+        if (index < text.length) {
+            typingElement.textContent += text.charAt(index);
+            index++;
+            setTimeout(typeName, 200);
+        }
+    }
+
+    typeName();
+
+});
