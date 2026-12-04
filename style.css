@@ -145,25 +145,6 @@ header {
     background: #dbeafe;
 }
 
-@media (max-width: 768px) {
-    .navbar {
-        flex-wrap: wrap;
-        padding: 15px 20px;
-    }
-
-    .nav-links {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .theme-toggle {
-        margin-left: auto;
-    }
-}
-
 /* =========================
    HERO SECTION
 ========================= */
@@ -301,17 +282,6 @@ footer {
 ========================= */
 
 @media (max-width: 768px) {
-
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
 
     .hero {
         flex-direction: column-reverse;
@@ -1600,4 +1570,124 @@ body.dark-theme footer {
     .animated-role {
         animation: none;
     }
+}
+
+
+
+
+
+/* =========================================
+   RESPONSIVE HAMBURGER NAVIGATION
+========================================= */
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border: 1px solid #dbe3ef;
+    border-radius: 8px;
+    background: #eff6ff;
+    cursor: pointer;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+.menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: #2563eb;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.menu-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle.active span:nth-child(2) { opacity: 0; }
+.menu-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+body.dark-theme .menu-toggle { background: #334155; border-color: #475569; }
+body.dark-theme .menu-toggle span { background: #93c5fd; }
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        position: relative;
+        width: 100%;
+        padding: 15px 20px;
+        box-sizing: border-box;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+    .menu-toggle { display: flex; margin-left: auto; }
+    .theme-toggle { margin-left: 0; }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 18px 20px 22px;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        text-align: center;
+        background: #ffffff;
+        border-top: 1px solid #e2e8f0;
+        box-shadow: 0 12px 20px rgba(15, 23, 42, 0.08);
+        z-index: 1001;
+    }
+    .nav-links.active { display: flex; }
+    .nav-links li, .nav-links a { width: 100%; }
+    .nav-links a { display: inline-block; padding: 4px 0; }
+    body.dark-theme .nav-links {
+        background: #111c32;
+        border-top-color: #334155;
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+    }
+}
+@media screen and (max-width: 380px) {
+    .navbar { padding-left: 14px; padding-right: 14px; }
+    .logo { font-size: 25px; }
+    .menu-toggle, .theme-toggle { width: 39px; height: 39px; }
+}
+
+.portfolio-source-link { margin-left: 14px; }
+@media (max-width: 480px) {
+    .portfolio-source-link { display: block; margin: 12px 0 0; }
+}
+
+/* Fix horizontal scrolling */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Make all elements responsive */
+* {
+    box-sizing: border-box;
+}
+
+/* Prevent content overflow */
+.container,
+.hero,
+.about,
+section {
+    max-width: 100%;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent long text from overflowing */
+p,
+h1,
+h2,
+h3 {
+    overflow-wrap: break-word;
 }
