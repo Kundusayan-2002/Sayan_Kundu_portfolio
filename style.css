@@ -15,6 +15,7 @@ body {
     background-color: #f8fafc;
     color: #1e293b;
     line-height: 1.6;
+    padding-top: 85px;
 }
 
 a {
@@ -37,9 +38,12 @@ html {
 
 header {
     width: 100%;
-    background-color: #ffffff;
-    position: sticky;
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    position: fixed;
     top: 0;
+    left: 0;
     z-index: 1000;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
 }
@@ -150,14 +154,29 @@ header {
 ========================= */
 
 .hero {
+    width: 100%;
     max-width: 1200px;
     min-height: 85vh;
-    margin: auto;
+
+    margin: 0 auto;
     padding: 80px 30px;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero-content {
@@ -1672,7 +1691,6 @@ body {
 
 /* Prevent content overflow */
 .container,
-.hero,
 .about,
 section {
     max-width: 100%;
